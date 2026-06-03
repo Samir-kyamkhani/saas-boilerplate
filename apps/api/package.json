@@ -14,7 +14,9 @@
   "license": "ISC",
   "devDependencies": {
     "@repo/typescript-config": "workspace:*",
+    "@types/bcrypt": "^6.0.0",
     "@types/node": "^22.15.3",
+    "tsup": "^8.5.1",
     "tsx": "^4.22.4",
     "typescript": "^5.9.2"
   },
