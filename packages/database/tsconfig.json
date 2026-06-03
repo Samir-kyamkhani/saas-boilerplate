@@ -1,0 +1,5 @@
+{
+  "extends": "@repo/typescript-config/nodejs.json",
+  "include": ["src/**/*", "prisma.config.ts", "prisma/seed/**/*.ts"],
+  "exclude": ["node_modules", "dist"]
+}
